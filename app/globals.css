@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F1ECDD;
+  color: #2A2E2B;
+}
+
+/* Perforated ticket edge, used on mission cards */
+.ticket-edge {
+  position: relative;
+}
+.ticket-edge::before,
+.ticket-edge::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  background: #F1ECDD;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+.ticket-edge::before { left: -8px; }
+.ticket-edge::after { right: -8px; }
+
+.stamp {
+  transform: rotate(-6deg);
+}
+
+.input {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #E3D9C2;
+  border-radius: 4px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+  color: #2A2E2B;
+}
+.input:focus {
+  outline: 2px solid #C6482B;
+  outline-offset: 1px;
+}
